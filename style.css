@@ -1,0 +1,1149 @@
+/* ===========================
+   FUENTES Y RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+    135deg,
+    #ff9ec4,
+    #ffd6e7,
+    #fff5fa);
+
+    overflow-x:hidden;
+
+    color:#444;
+}
+
+/* ===========================
+   CORAZONES
+=========================== */
+
+#corazones{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:url("fondo.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.capa{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.contenidoHero{
+
+    position:relative;
+
+    z-index:5;
+
+    color:white;
+
+    width:90%;
+
+    max-width:800px;
+
+}
+
+.contenidoHero h1{
+
+    font-size:70px;
+
+    font-family:'Dancing Script',cursive;
+
+    margin-bottom:25px;
+
+    animation:aparecer 2s;
+
+}
+
+.contenidoHero p{
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   BOTON PRINCIPAL
+=========================== */
+
+.contenidoHero button{
+
+    background:#ff4f87;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 45px;
+
+    font-size:20px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.contenidoHero button:hover{
+
+    transform:translateY(-6px);
+
+    background:#ff2168;
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.35);
+
+}
+
+/* ===========================
+   CARTA
+=========================== */
+
+.carta{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:90px auto;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.15);
+
+    text-align:center;
+
+    display:none;
+
+}
+
+.carta h2{
+
+    color:#ff2168;
+
+    font-size:45px;
+
+    margin-bottom:30px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.carta p{
+
+    font-size:21px;
+
+    line-height:2;
+
+}
+
+/* ===========================
+   FLORES
+=========================== */
+
+.flores{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.flores h2{
+
+    font-size:42px;
+
+    color:#ff2168;
+
+    margin-bottom:30px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.ramo{
+
+    width:280px;
+
+    animation:flotar 4s infinite ease-in-out;
+
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes flotar{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+@keyframes aparecer{
+
+0%{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* ===========================
+   FRASES
+=========================== */
+
+.frases{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:80px auto;
+
+    padding:45px;
+
+    background:white;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.frases h2{
+
+    color:#ff2168;
+
+    font-size:40px;
+
+    margin-bottom:25px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+#frase{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    font-style:italic;
+
+    transition:.5s;
+
+}
+
+/* ===========================
+   GALERIA
+=========================== */
+
+.galeria{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:90px auto;
+
+    text-align:center;
+
+}
+
+.galeria h2{
+
+    font-size:42px;
+
+    color:#ff2168;
+
+    margin-bottom:40px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.imagenes{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.imagenes img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.imagenes img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.contador{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:90px auto;
+
+    text-align:center;
+
+}
+
+.contador h2{
+
+    font-size:42px;
+
+    color:#ff2168;
+
+    margin-bottom:35px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.tiempo{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.tiempo div{
+
+    background:white;
+
+    width:160px;
+
+    padding:35px 20px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.tiempo span{
+
+    display:block;
+
+    font-size:50px;
+
+    color:#ff2168;
+
+    font-weight:bold;
+
+}
+
+.tiempo p{
+
+    margin-top:15px;
+
+    font-size:20px;
+
+}
+
+/* ===========================
+   BOTONES
+=========================== */
+
+.botones{
+
+    width:90%;
+
+    max-width:800px;
+
+    margin:90px auto;
+
+    text-align:center;
+
+}
+
+.botones h2{
+
+    font-size:42px;
+
+    color:#ff2168;
+
+    margin-bottom:30px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.botones button{
+
+    margin:15px;
+
+    padding:18px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f87;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.botones button:hover{
+
+    background:#ff2168;
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   SORPRESA
+=========================== */
+
+.sorpresa{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:90px auto;
+
+    padding:50px;
+
+    background:white;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.sorpresa h2{
+
+    font-size:42px;
+
+    color:#ff2168;
+
+    margin-bottom:25px;
+
+    font-family:'Dancing Script',cursive;
+
+}
+
+.sorpresa button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff2168;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.sorpresa button:hover{
+
+    transform:scale(1.05);
+
+}
+
+#mensajeFinal{
+
+    margin-top:35px;
+
+    display:none;
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    color:#444;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:80px;
+
+    background:#ff2168;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+    font-size:20px;
+
+}
+/* ===========================
+   EFECTO DE APARICIÓN
+=========================== */
+
+.hero,
+.carta,
+.flores,
+.frases,
+.galeria,
+.contador,
+.botones,
+.sorpresa{
+
+    animation:subir 1s ease;
+
+}
+
+@keyframes subir{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   CORAZONES FLOTANTES
+=========================== */
+
+.corazon{
+
+    position:fixed;
+
+    bottom:-50px;
+
+    color:#ff2d75;
+
+    font-size:25px;
+
+    animation:corazonSube linear forwards;
+
+    pointer-events:none;
+
+    z-index:999;
+
+}
+
+@keyframes corazonSube{
+
+    0%{
+
+        transform:
+        translateY(0)
+        scale(1);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:
+        translateY(-120vh)
+        scale(1.8);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ===========================
+   BRILLO EN TITULOS
+=========================== */
+
+h1,
+h2{
+
+    text-shadow:
+
+    0 0 10px rgba(255,255,255,.5);
+
+}
+
+/* ===========================
+   SOMBRAS
+=========================== */
+
+.producto,
+.carta,
+.frases,
+.sorpresa,
+.tiempo div{
+
+    transition:.4s;
+
+}
+
+.producto:hover,
+.carta:hover,
+.frases:hover,
+.sorpresa:hover,
+.tiempo div:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   IMAGENES
+=========================== */
+
+img{
+
+    user-select:none;
+
+}
+
+img:hover{
+
+    filter:brightness(1.05);
+
+}
+
+/* ===========================
+   SCROLL
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ffe4ef;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff4f87;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff2168;
+
+}
+
+/* ===========================
+   RESPONSIVE TABLET
+=========================== */
+
+@media(max-width:900px){
+
+    .contenidoHero h1{
+
+        font-size:55px;
+
+    }
+
+    .contenidoHero p{
+
+        font-size:19px;
+
+    }
+
+    .carta{
+
+        padding:35px;
+
+    }
+
+    .tiempo{
+
+        gap:15px;
+
+    }
+
+    .tiempo div{
+
+        width:140px;
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE CELULAR
+=========================== */
+
+@media(max-width:600px){
+
+    .contenidoHero h1{
+
+        font-size:42px;
+
+    }
+
+    .contenidoHero p{
+
+        font-size:17px;
+
+    }
+
+    .contenidoHero button{
+
+        width:100%;
+
+        padding:16px;
+
+    }
+
+    .carta{
+
+        padding:25px;
+
+    }
+
+    .carta h2{
+
+        font-size:34px;
+
+    }
+
+    .carta p{
+
+        font-size:18px;
+
+    }
+
+    .flores h2,
+    .frases h2,
+    .galeria h2,
+    .contador h2,
+    .botones h2,
+    .sorpresa h2{
+
+        font-size:32px;
+
+    }
+
+    .ramo{
+
+        width:200px;
+
+    }
+
+    .imagenes{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .imagenes img{
+
+        height:250px;
+
+    }
+
+    .tiempo{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .tiempo div{
+
+        width:180px;
+
+    }
+
+    .botones button{
+
+        width:100%;
+
+        margin:10px 0;
+
+    }
+
+    .sorpresa{
+
+        padding:30px 20px;
+
+    }
+
+    footer{
+
+        font-size:17px;
+
+    }
+
+}
+
+/* ===========================
+   SELECCION DE TEXTO
+=========================== */
+
+::selection{
+
+    background:#ff4f87;
+
+    color:white;
+
+}
+
+/* ===========================
+   FIN DEL CSS
+=========================== */
+/* ===========================
+   PANTALLA DE BIENVENIDA
+=========================== */
+
+#bienvenida{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(135deg,#ff5f9e,#ffb6d9,#fff0f6);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:100000;
+
+    transition:1.2s;
+}
+
+.bienvenida-contenido{
+
+    width:90%;
+    max-width:650px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.bienvenida-contenido h1{
+
+    font-size:90px;
+
+    margin-bottom:20px;
+
+    animation:latido 2s infinite;
+
+}
+
+.bienvenida-contenido h2{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:55px;
+
+    color:#ff2168;
+
+    margin-bottom:25px;
+
+}
+
+.bienvenida-contenido p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.bienvenida-contenido button{
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:22px;
+
+    background:#ff2168;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.bienvenida-contenido button:hover{
+
+    transform:scale(1.08);
+
+    background:#e1005a;
+
+}
+
+@keyframes latido{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+/* ===========================
+   MENU SUPERIOR
+=========================== */
+
+#menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 50px;
+
+    background: rgba(0,0,0,.25);
+    backdrop-filter: blur(15px);
+
+    z-index: 9999;
+}
+
+.logoMenu{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#menu ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li{
+    list-style: none;
+}
+
+#menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+#menu a:hover{
+    color: #ffd700;
+}

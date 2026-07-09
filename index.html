@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Un Detalle Especial ❤️</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- PANTALLA DE BIENVENIDA -->
+
+<div id="bienvenida">
+    
+
+    <div class="bienvenida-contenido">
+
+        <h1>🌹</h1>
+
+        <h2>Un detalle especial</h2>
+
+        <p>
+            Antes de continuar...
+            <br><br>
+            Hay pequeños detalles que se hacen con mucho cariño.
+            Espero que disfrutes este momento.
+        </p>
+
+        <button onclick="entrarPagina()">
+            ❤️ Entrar ❤️
+        </button>
+
+    </div>
+
+</div>
+<!-- ===========================
+     MENU
+=========================== -->
+
+<nav id="menu">
+
+    <div class="logoMenu">
+
+        ❤️ Un Detalle Especial
+
+    </div>
+
+    <ul>
+
+        <li>
+            <a href="#inicio">Inicio</a>
+        </li>
+
+        <li>
+            <a href="#carta">Carta</a>
+        </li>
+
+        <li>
+            <a href="#flores">Flores</a>
+        </li>
+
+        <li>
+            <a href="#galeria">Galería</a>
+        </li>
+
+        <li>
+            <a href="#contador">Cuenta</a>
+        </li>
+
+        <li>
+            <a href="#sorpresa">Sorpresa</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Corazones -->
+
+<div id="corazones"></div>
+
+<!-- Música -->
+
+<audio
+id="musica"
+loop>
+
+<source
+src="romantica.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+<div class="capa"></div>
+
+<div class="contenidoHero">
+
+<h1>
+
+Un pequeño detalle
+
+</h1>
+
+<p>
+
+Hay personas que iluminan la vida
+con una simple sonrisa.
+
+</p>
+
+<button
+onclick="abrirCarta()">
+
+💌 Abrir Carta
+
+</button>
+
+</div>
+
+</section>
+
+<!-- CARTA -->
+
+<section
+id="carta"
+class="carta">
+
+<h2>
+
+💖 Para Ti
+
+</h2>
+
+<p>
+
+Quise crear algo diferente.
+
+No es un regalo costoso.
+
+No es algo comprado.
+
+Es un pequeño detalle hecho
+con tiempo, dedicación y mucho cariño.
+
+Porque algunas personas hacen que
+los días sean mejores simplemente
+con existir.
+
+Espero que cada vez que veas esta
+página recuerdes que siempre habrá
+motivos para sonreír.
+
+🌹❤️
+
+</p>
+
+</section>
+
+<!-- FLORES -->
+
+<section class="flores" id="flores">
+
+<h2>
+
+🌹 Un ramo para ti
+
+</h2>
+
+<img
+src="ramo.png"
+alt="Ramo"
+class="ramo">
+
+</section>
+
+<!-- FRASES -->
+
+<section class="frases">
+
+<h2>
+
+✨ Una frase para hoy
+
+</h2>
+
+<p id="frase">
+
+"La felicidad es más bonita cuando
+se comparte."
+
+</p>
+
+</section>
+
+<!-- GALERÍA -->
+
+<section class="galeria" id="galeria">
+
+<h2>
+
+📸 Galería
+
+</h2>
+
+<div class="imagenes">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+
+</div>
+
+</section>
+
+<!-- CUENTA REGRESIVA -->
+
+<section class="contador" id="contador">
+
+<h2>
+
+⏳ Cuenta Regresiva
+
+</h2>
+
+<div class="tiempo">
+
+<div>
+
+<span id="dias">
+
+00
+
+</span>
+
+<p>Días</p>
+
+</div>
+
+<div>
+
+<span id="horas">
+
+00
+
+</span>
+
+<p>Horas</p>
+
+</div>
+
+<div>
+
+<span id="minutos">
+
+00
+
+</span>
+
+<p>Minutos</p>
+
+</div>
+
+<div>
+
+<span id="segundos">
+
+00
+
+</span>
+
+<p>Segundos</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BOTONES -->
+
+<section class="botones">
+
+<h2>
+
+❤️ Una pregunta:
+ME AMAS?
+
+</h2>
+
+<button
+id="si">
+
+Sí 💖
+
+</button>
+
+<button
+id="mucho">
+
+Muchísimo ❤️
+
+</button>
+
+</section>
+
+<!-- SORPRESA -->
+
+<section class="sorpresa" id="sorpresa">
+
+<h2>
+
+🎁 Tengo una sorpresa
+
+</h2>
+
+<button
+onclick="mostrarSorpresa()">
+
+Descubrir
+
+</button>
+
+<div
+id="mensajeFinal">
+
+🌹
+
+Gracias por llegar hasta aquí.
+
+A veces los detalles más simples
+son los que más se recuerdan.
+
+❤️
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+Hecho con mucho cariño 💕
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
